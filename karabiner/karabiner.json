@@ -16,7 +16,8 @@
                                     "key_code": "left_shift",
                                     "modifiers": ["left_control", "left_option", "left_command"]
                                 }],
-                                "to_if_alone": [{ "key_code": "japanese_kana" }]
+                                "to_if_alone": [{ "key_code": "japanese_kana" }],
+                                "parameters": { "basic.to_if_alone_timeout_milliseconds": 300 }
                             }
                         ]
                     },
@@ -61,6 +62,7 @@
                                 },
                                 "to": [{ "key_code": "left_control" }],
                                 "to_if_alone": [{ "key_code": "japanese_eisuu" }],
+                                "parameters": { "basic.to_if_alone_timeout_milliseconds": 300 },
                                 "type": "basic"
                             },
                             {
@@ -93,7 +95,8 @@
                                     "modifiers": { "optional": ["any"] }
                                 },
                                 "to": [{ "key_code": "left_command" }],
-                                "to_if_alone": [{ "key_code": "japanese_eisuu" }]
+                                "to_if_alone": [{ "key_code": "japanese_eisuu" }],
+                                "parameters": { "basic.to_if_alone_timeout_milliseconds": 300 }
                             }
                         ]
                     }
