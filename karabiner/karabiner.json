@@ -4,7 +4,7 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "Right Command to Hyper (hold) / Japanese input (tap)",
+                        "description": "Right Command to Hyper (hold) / Japanese input (tap) [EXPERIMENT 2026-12-22: tap-to-switch input]",
                         "manipulators": [
                             {
                                 "type": "basic",
@@ -86,7 +86,7 @@
                         ]
                     },
                     {
-                        "description": "Left Command: English input (tap)",
+                        "description": "Left Command: English input (tap) [EXPERIMENT 2026-12-22: tap-to-switch input]",
                         "manipulators": [
                             {
                                 "type": "basic",

@@ -8,7 +8,7 @@ Window management, terminal, and nvim configs for macOS. Works with HHKB, MacBoo
 |--------|---------|
 | `skhd/` | Hotkey daemon - window management keybindings |
 | `yabai/` | Tiling window manager config |
-| `karabiner/` | Keyboard remapping (hyper key, caps→cmd, terminal ctrl/cmd swap) |
+| `karabiner/` | Keyboard remapping (hyper key, caps→cmd, terminal ctrl/cmd swap, tap left/right cmd for English/Japanese input — live experiment since 2026-12-22, see below) |
 | `ghostty/` | Terminal emulator config (primary terminal — opacity, blur, font, padding) |
 | `alacritty/` | Terminal emulator config (fallback — opacity, font, padding) |
 | `nvim/` | Neovim config (nvchad-based, custom plugins, LSPs) |
@@ -85,3 +85,15 @@ skhd --start-service
 ```
 
 Note: yabai requires accessibility permissions and may need SIP partially disabled for full functionality. See [yabai wiki](https://github.com/koekeishiya/yabai/wiki).
+
+## Live experiments
+
+### Tap ⌘ to switch input (since 2026-12-22)
+
+Tap left ⌘ (or Caps) = English, tap right ⌘ = Japanese. Holds and chords are unchanged (right ⌘ is still hyper). Tap window is 300ms.
+
+- Rules: the `[EXPERIMENT …]` descriptions in `karabiner/karabiner.json`, plus `to_if_alone` on the terminal cmd/ctrl swap.
+- Watching for: kana appearing after an aborted hyper chord or a ⌘-click.
+- Fallback if it misfires: hyper + key chords instead of taps.
+- Revert: `git revert bb0530b ce52c52` and this commit.
+- Karabiner does not always notice edits through the symlink: `touch -h ~/.config/karabiner/karabiner.json`.
