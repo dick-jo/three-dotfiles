@@ -4,7 +4,7 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "Right Command to Hyper (hold) / Command (tap)",
+                        "description": "Right Command to Hyper (hold) / Japanese input (tap)",
                         "manipulators": [
                             {
                                 "type": "basic",
@@ -16,7 +16,7 @@
                                     "key_code": "left_shift",
                                     "modifiers": ["left_control", "left_option", "left_command"]
                                 }],
-                                "to_if_alone": [{ "key_code": "right_command" }]
+                                "to_if_alone": [{ "key_code": "japanese_kana" }]
                             }
                         ]
                     },
@@ -60,6 +60,7 @@
                                     "modifiers": { "optional": ["any"] }
                                 },
                                 "to": [{ "key_code": "left_control" }],
+                                "to_if_alone": [{ "key_code": "japanese_eisuu" }],
                                 "type": "basic"
                             },
                             {
@@ -79,6 +80,20 @@
                                 },
                                 "to": [{ "key_code": "left_command" }],
                                 "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "Left Command: English input (tap)",
+                        "manipulators": [
+                            {
+                                "type": "basic",
+                                "from": {
+                                    "key_code": "left_command",
+                                    "modifiers": { "optional": ["any"] }
+                                },
+                                "to": [{ "key_code": "left_command" }],
+                                "to_if_alone": [{ "key_code": "japanese_eisuu" }]
                             }
                         ]
                     }
